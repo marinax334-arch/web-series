@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Series</title>
+    
+</head>
+<body>
+    <h1>This is Category 7</h1>
+    <h3> Task 1</h3>
+<h2>Registration Form</h2>
+<form action="#" method="post">
+
+    <label for="username">User Name</label><br>
+    <input type="text" id="username" name="username"  placeholder="Enter the Name"><br>
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" required><br>
+    <label for="password">Password:</label><br>
+    <input type="password" id="password" name="password"><br>
+<h3>Gender</h3>
+
+<input type="radio" id="male" name="gender" value="male" checked>
+<label for="male">Male</label><br>
+
+<input type="radio" id="female" name="gender" value="female">
+<label for="female">Female</label>
+    <h3>Favourite Hobbies</h3>
+    <input type="checkbox" id="cricket" name="hobby" value="cricket">
+    <label for="cricket">I like Cricket</label><br>
+    <input type="checkbox" id="hockey" name="hobby" value="hockey">
+    <label for="hockey">I like Hockey</label><br>
+    <input type="checkbox" id="football" name="hobby" value="football">
+    <label for="football">I like Football</label><br>
+    <label for="country">Select Country:</label><br>
+    <select name="country" id="country">
+        <option value="pak">Pakistan</option>
+        <option value="usa">USA</option>
+        <option value="uk">UK</option>
+    </select><br><br>
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+    
+</form>
+
+    <h3> Task 2</h3>
+    <h2>Feedback Form</h2>
+    <form action="#" method="get">
+    <label for="username">User Name</label><br>
+    <input type="text" id="username" name="username"  placeholder="Enter the Name"></input><br>
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" required><br>
+
+    <label for="rating">Rating(1-5):</label><br>
+    <select id="rating" name="rating">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+    </select><br>
+    
+    <label for="comment">Comment:</label><br>
+    <textarea id="comment" name="comment" placeholder="Enter your feedback"></textarea>
+    <br>
+    <label for="prog">Progress Bar</label>
+    <progress id="prog" name="prog" value="3" min="0" max="5">60%</progress><br>
+    <input type="submit" value="submit">
+
+    </form>
+
+    
+    <h3> Task 3</h3>
+    <h2>Product Order Form</h2>
+
+    <form oninput="total.value=parseInt(quantity.value)*parseInt(price.value)">
+        <h2>Choose Product</h2>
+        <select name="product" id="product">
+            <optgroup label="FRUIT">
+                <option value="banana">Banana</option>
+                <option value="apple">Apple</option>
+                <option value="mango">Mango</option>
+            </optgroup>
+            <optgroup label="RICE">
+                <option value="channa">Channa Pulao</option>
+                <option value="beef">Beef Pulao</option>
+            </optgroup>
+        </select><br>
+        <label for="file">Receipt Upload</label><br>
+        <input type="file" id="file" name="file" accept="image/*, application/pdf">
+<br>
+<label for="quantity">Quantity:</label><br>
+        <input type="number" id="quantity" name="quantity" min="0" max="100">
+        <br><br>
+        <label for="price">Price:</label>
+<br>
+        <input type="number" id="price" name="price" min="1">
+        
+<br> <br>   
+        <label for="total">Total Price:</label>
+        <output name="total" ></output>
+
+        
+    </form>
+</body>
+</html>

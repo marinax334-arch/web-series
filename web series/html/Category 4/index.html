@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Series</title>
+</head>
+<body>
+  <h1>This is Category 4 task 1.</h1>
+
+  <img src="/images/burj_khalifa.jpg " alt="Burj Khalifa" width="100" loading="lazy">
+
+  <h5>Figure with caption</h5>
+  <figure>
+    <img src="/images/nust_image.jpg" alt="NUST Pic">
+    <figcaption>The Beautiful view of NUST</figcaption>
+  </figure>
+
+  <h5>Picture Tag for responsive image</h5>
+  
+<picture>
+  <!-- Small screens (mobile) -->
+  <source media="(max-width: 599px)" srcset="/images/uno_image.png">
+  <!-- Medium screens (tablet) -->
+  <source media="(min-width: 600px)" srcset="/images/nust_image.jpg">
+  <!-- Large screens (desktop) -->
+  <source media="(min-width: 1024px)" srcset="/images/burj_khalifa.jpg">
+
+  <!-- Fallback -->
+  <img src="/images/pak_map.jpg" alt="Responsive example">
+</picture>
+
+
+<h2>Video Test</h2>
+<video controls autoplay loop muted width="400" poster="/images/uno_image.png">
+  <source src="/images/intro_vedio.mp4" type="video/mp4">
+  browser does not support the video element.
+</video>
+
+<h2>Audio Test</h2>
+<audio controls autoplay loop muted>
+  <source src="/images/intro_vedio.mp4" type="audio/mpeg">
+  browser does not support the audio element.
+</audio>
+
+
+<h1>This is Task 3</h1>
+
+<img src="/images/pak_map.jpg" usemap="#pakmap">
+<map name="pakmap">
+  <area shape="circle" coords="45,45,45 " href="clickmap.html">
+  <area shape="rect" coords="190,270,234,154" href="clickmap2.html" >
+</map>
+
+<br>
+
+<iframe width="560" height="315" 
+src="https://www.youtube.com/embed/Ffx0S5DPD-w?si=Kju1hnshrno2poaE" 
+title="YouTube video player" 
+frameborder="0" 
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+referrerpolicy="strict-origin-when-cross-origin" 
+allowfullscreen>
+</iframe>
+</body>
+</html>
